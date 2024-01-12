@@ -13,4 +13,4 @@ rm -rf README.md
 rm -rf .git
 
 # Remove the script itself
-rm -- "$0"
+rm -rf setup.sh
