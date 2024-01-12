@@ -1,0 +1,16 @@
+# Ignore everything
+*
+
+# Except the following exceptions:
+
+# Do not ignore the .gitignore file itself
+!.gitignore
+
+# Do not ignore the "setup" file
+!setup.sh
+
+# Do not ignore the "Common" directory
+!Common/
+
+# Do not ignore the contents of the "Common" directory
+!Common/**
