@@ -1,14 +1,17 @@
 # STM32-base
 
-This repository is aimed to be copied into an STM32 project to use GIT properly.
+This repository is aimed to be used into an STM32Cube project in order to use GIT properly with different STM32 models.
+
+In fact, the use of git with STM32Cube is not straightforward as the latter generates lots of different files depending on your STM32 model.
+This repo addresses the problem by decoupling STM32 specific files (that will be ignored by git), and your code files.
 
 ## Instructions
 
-1. Create your project on STM32CubeIDE with the right configuration
+1. Create your project on STM32CubeIDE with the right configuration according to your STM32 model
 2. Open a GIT bash into the root of your project
 3. Clone the stm32-base project: `git clone --depth=1 https://gitlab.com/Nanssss/stm32-base`
 3. Run the command `stm32-base/setup.sh`
-4. In STM32Cube, do **right click on your project -> Refresh**
+4. In STM32Cube, **right click on your project -> Refresh**
 4. In STM32Cube, go to **Project -> Properties -> C/C++ Build -> Settings -> Tool Settings -> MCU GCC Compiler -> Include paths** and add the path **${ProjDirPath}/Common**
 5. Add `#include "real_main.h"` in the **/Core/Inc/main.h**
 6. In the **while** loop of the **main** function of the **/Core/Src/main.c** file, add `real_main();` to call your real main
