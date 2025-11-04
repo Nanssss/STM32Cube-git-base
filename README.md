@@ -9,7 +9,7 @@ This repo addresses the problem by decoupling STM32 specific files (that will be
 
 1. Create your project on STM32CubeIDE with the right configuration according to your STM32 model
 2. Open a GIT bash into the root of your project
-3. Clone the stm32-base project: `git clone --depth=1 https://gitlab.com/Nanssss/stm32-base`
+3. Clone the stm32-base project: `git clone --depth=1 https://github.com/Nanssss/STM32Cube-git-base.git`
 3. Run the command `stm32-base/setup.sh`
 4. In STM32Cube, **right click on your project -> Refresh**
 4. In STM32Cube, go to **Project -> Properties -> C/C++ Build -> Settings -> Tool Settings -> MCU GCC Compiler -> Include paths** and add the path **${ProjDirPath}/Common**
